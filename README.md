@@ -45,5 +45,11 @@ t_combine=t+t1
 print(t_combine)
 b. Repeat the elements of “t_combine” 3 times
 print(t_combine *3)
+c. Access the 3rd element from “t_combine”
+print(t_combine[2])
+d. Access the first three elements from “t_combine”
+print(t_combine[:3])
+e. Access the last three elements from “t_combine”
+print(t_combine[-3:])
 
 
